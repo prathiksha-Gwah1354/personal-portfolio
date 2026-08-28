@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal Profile & Portfolio of Prathiksha A - Software Developer, Problem Solver, and Creator.">
+  <title>Prathiksha A | Personal Portfolio</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-logo">PA</span>
+        <span class="brand-name">Prathiksha A</span>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#timeline" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark/light theme" title="Toggle theme">
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+
+        <!-- Mobile Menu Hamburger -->
+        <button id="hamburger-btn" class="icon-btn mobile-only" aria-label="Open menu" aria-expanded="false">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <div class="badge-pill">
+            <span class="badge-dot"></span> Available for new opportunities
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Prathiksha A</span>
+          </h1>
+          <h2 class="hero-subtitle">
+            I am a <span class="typing-text" id="typing-text">Developer & Innovator</span><span class="cursor">|</span>
+          </h2>
+          <p class="hero-description">
+            Passionate about building thoughtful digital experiences, scalable applications, and solving real-world problems through clean code and modern technologies.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#contact" class="btn btn-primary">
+              <span>Get in Touch</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#projects" class="btn btn-secondary">
+              <span>View Projects</span>
+            </a>
+            <a href="#about" class="btn btn-outline">
+              <span>About Me</span>
+            </a>
+          </div>
+
+          <!-- Social Quick Links -->
+          <div class="hero-socials">
+            <span class="social-label">Connect with me:</span>
+            <div class="social-icons">
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </a>
+              <a href="mailto:prathiksha@example.com" class="social-link" title="Email Me">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Avatar Card -->
+        <div class="hero-visual reveal">
+          <div class="avatar-card glass-card">
+            <div class="avatar-glow"></div>
+            <div class="avatar-wrapper">
+              <!-- Default Avatar Graphic / Replace with <img src="your-photo.jpg" alt="Prathiksha A"> -->
+              <div class="avatar-placeholder">
+                <span class="avatar-initials">PA</span>
+              </div>
+            </div>
+            <div class="avatar-info">
+              <span class="avatar-name">Prathiksha A</span>
+              <span class="avatar-status">✨ Building exciting projects</span>
+            </div>
+            <div class="avatar-tags">
+              <span class="mini-tag">💻 Code</span>
+              <span class="mini-tag">🎨 Design</span>
+              <span class="mini-tag">🚀 Innovation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get to know me</span>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">A brief glimpse into my journey, mindset, and what fuels my passion.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Biography Column -->
+          <div class="about-bio glass-card reveal">
+            <h3 class="bio-heading">👋 Hello World!</h3>
+            <p>
+              I am a technology enthusiast with a drive for creating intuitive, efficient, and impactful digital solutions. My focus is on turning complex challenges into straightforward, elegant, and user-friendly products.
+            </p>
+            <p>
+              Whether it's designing modern user interfaces, architecting resilient application logic, or experimenting with emerging technologies, I thrive in environments that challenge me to continuously learn and innovate.
+            </p>
+            <p>
+              When I'm not writing code or debugging, you can usually find me reading tech blogs, exploring new tools, brainstorming creative ideas, or collaborating with like-minded peers.
+            </p>
+
+            <div class="bio-highlights">
+              <div class="highlight-item">
+                <span class="highlight-icon">🎯</span>
+                <div>
+                  <strong>Goal-Oriented:</strong> Striving to build scalable products that make a difference.
+                </div>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-icon">⚡</span>
+                <div>
+                  <strong>Fast Learner:</strong> Always enthusiastic about mastering new stacks and frameworks.
+                </div>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-icon">🤝</span>
+                <div>
+                  <strong>Collaborative:</strong> Enjoying teamwork, open exchange of ideas, and pair programming.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Stats / Highlights -->
+          <div class="about-stats-container">
+            <div class="stat-card glass-card reveal">
+              <div class="stat-number">3+</div>
+              <div class="stat-title">Core Domains</div>
+              <div class="stat-desc">Frontend, Backend & Systems</div>
+            </div>
+            <div class="stat-card glass-card reveal">
+              <div class="stat-number">10+</div>
+              <div class="stat-title">Projects Built</div>
+              <div class="stat-desc">From web apps to utilities</div>
+            </div>
+            <div class="stat-card glass-card reveal">
+              <div class="stat-number">100%</div>
+              <div class="stat-title">Dedication</div>
+              <div class="stat-desc">Committed to clean & performant code</div>
+            </div>
+            <div class="stat-card glass-card reveal">
+              <div class="stat-number">24/7</div>
+              <div class="stat-title">Curiosity</div>
+              <div class="stat-desc">Always exploring modern tech</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">What I Work With</span>
+          <h2 class="section-title">Skills & <span class="gradient-text">Expertise</span></h2>
+          <p class="section-subtitle">Tools, technologies, and practices I leverage to bring ideas to life.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill Category 1: Languages & Core -->
+          <div class="skill-category-card glass-card reveal">
+            <div class="category-header">
+              <div class="category-icon">⚡</div>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="skills-chips">
+              <div class="skill-chip"><span>JavaScript</span><span class="skill-level">Advanced</span></div>
+              <div class="skill-chip"><span>Python</span><span class="skill-level">Proficient</span></div>
+              <div class="skill-chip"><span>HTML5 / CSS3</span><span class="skill-level">Advanced</span></div>
+              <div class="skill-chip"><span>C / C++</span><span class="skill-level">Intermediate</span></div>
+              <div class="skill-chip"><span>SQL</span><span class="skill-level">Intermediate</span></div>
+            </div>
+          </div>
+
+          <!-- Skill Category 2: Frameworks & Libraries -->
+          <div class="skill-category-card glass-card reveal">
+            <div class="category-header">
+              <div class="category-icon">⚛️</div>
+              <h3>Frameworks & Web</h3>
+            </div>
+            <div class="skills-chips">
+              <div class="skill-chip"><span>React / Next.js</span><span class="skill-level">Intermediate</span></div>
+              <div class="skill-chip"><span>Node.js / Express</span><span class="skill-level">Proficient</span></div>
+              <div class="skill-chip"><span>Tailwind CSS</span><span class="skill-level">Advanced</span></div>
+              <div class="skill-chip"><span>RESTful APIs</span><span class="skill-level">Advanced</span></div>
+              <div class="skill-chip"><span>Responsive Design</span><span class="skill-level">Expert</span></div>
+            </div>
+          </div>
+
+          <!-- Skill Category 3: Tools & Platforms -->
+          <div class="skill-category-card glass-card reveal">
+            <div class="category-header">
+              <div class="category-icon">🛠️</div>
+              <h3>Tools & Workflow</h3>
+            </div>
+            <div class="skills-chips">
+              <div class="skill-chip"><span>Git & GitHub</span><span class="skill-level">Proficient</span></div>
+              <div class="skill-chip"><span>VS Code / IDEs</span><span class="skill-level">Expert</span></div>
+              <div class="skill-chip"><span>Figma UI/UX</span><span class="skill-level">Intermediate</span></div>
+              <div class="skill-chip"><span>Linux / Bash</span><span class="skill-level">Proficient</span></div>
+              <div class="skill-chip"><span>Postman</span><span class="skill-level">Proficient</span></div>
+            </div>
+          </div>
+
+          <!-- Skill Category 4: Professional & Soft Skills -->
+          <div class="skill-category-card glass-card reveal">
+            <div class="category-header">
+              <div class="category-icon">💡</div>
+              <h3>Professional Strengths</h3>
+            </div>
+            <div class="skills-chips">
+              <div class="skill-chip"><span>Problem Solving</span><span class="skill-level">Core</span></div>
+              <div class="skill-chip"><span>Code Quality & Testing</span><span class="skill-level">Core</span></div>
+              <div class="skill-chip"><span>Technical Communication</span><span class="skill-level">Core</span></div>
+              <div class="skill-chip"><span>Agile Collaboration</span><span class="skill-level">Core</span></div>
+              <div class="skill-chip"><span>Continuous Learning</span><span class="skill-level">Core</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Timeline -->
+    <section id="timeline" class="section timeline-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">My Path</span>
+          <h2 class="section-title">Education & <span class="gradient-text">Journey</span></h2>
+          <p class="section-subtitle">Milestones that have shaped my knowledge and technical foundations.</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-marker">
+              <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">2024 – Present</span>
+              <h3 class="timeline-title">Software Developer & Builder</h3>
+              <span class="timeline-subtitle">Independent / Projects</span>
+              <p class="timeline-text">
+                Developing full-stack web applications, exploring modern development workflows, and contributing to open projects. Designing responsive user interfaces and backend integrations.
+              </p>
+              <div class="timeline-tags">
+                <span class="mini-tag">Web Dev</span>
+                <span class="mini-tag">UI/UX</span>
+                <span class="mini-tag">APIs</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-marker">
+              <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">2022 – 2026</span>
+              <h3 class="timeline-title">Bachelor of Engineering / Technology</h3>
+              <span class="timeline-subtitle">University / College</span>
+              <p class="timeline-text">
+                Studying core Computer Science principles, Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems, and Software Engineering methodologies.
+              </p>
+              <div class="timeline-tags">
+                <span class="mini-tag">Computer Science</span>
+                <span class="mini-tag">DSA</span>
+                <span class="mini-tag">Databases</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-marker">
+              <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">2020 – 2022</span>
+              <h3 class="timeline-title">Higher Secondary Education</h3>
+              <span class="timeline-subtitle">Pre-University / High School</span>
+              <p class="timeline-text">
+                Focus on Mathematics, Physics, and Computer Science. Built foundational problem-solving and analytical reasoning abilities.
+              </p>
+              <div class="timeline-tags">
+                <span class="mini-tag">Mathematics</span>
+                <span class="mini-tag">Foundations</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Featured Work</span>
+          <h2 class="section-title">Highlighted <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">A collection of select applications and tools I've built.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card glass-card reveal">
+            <div class="project-banner project-banner-1">
+              <div class="project-banner-overlay">
+                <span class="project-icon">🌐</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">Responsive</span>
+              </div>
+              <h3 class="project-title">Interactive Portfolio Hub</h3>
+              <p class="project-desc">
+                A modern, responsive personal website featuring theme toggling, scroll animations, dynamic typing headers, and modular architecture.
+              </p>
+              <div class="project-footer">
+                <a href="#hero" class="project-link">
+                  <span>Live Preview</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link code-link">
+                  <span>Source Code</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass-card reveal">
+            <div class="project-banner project-banner-2">
+              <div class="project-banner-overlay">
+                <span class="project-icon">📊</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Data Analysis</span>
+                <span class="tag">REST API</span>
+              </div>
+              <h3 class="project-title">Smart Analytics & Insights Dashboard</h3>
+              <p class="project-desc">
+                Data visualization tool that aggregates metrics, generates insightful charts, and provides automated summary reports.
+              </p>
+              <div class="project-footer">
+                <a href="#" class="project-link" onclick="alert('Project demo link placeholder'); return false;">
+                  <span>Live Demo</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link code-link">
+                  <span>Source Code</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card glass-card reveal">
+            <div class="project-banner project-banner-3">
+              <div class="project-banner-overlay">
+                <span class="project-icon">⚡</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">Web App</span>
+                <span class="tag">Productivity</span>
+                <span class="tag">Storage</span>
+              </div>
+              <h3 class="project-title">Focus & Task Management Suite</h3>
+              <p class="project-desc">
+                A sleek task tracker and focus timer with custom boards, keyboard shortcuts, priority labeling, and offline data persistence.
+              </p>
+              <div class="project-footer">
+                <a href="#" class="project-link" onclick="alert('Project demo link placeholder'); return false;">
+                  <span>Live Demo</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link code-link">
+                  <span>Source Code</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Let's Connect</span>
+          <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+          <p class="section-subtitle">Have a question, opportunity, or just want to say hi? I'd love to hear from you!</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Cards -->
+          <div class="contact-info-col reveal">
+            <div class="contact-card glass-card">
+              <div class="contact-card-icon">✉️</div>
+              <div class="contact-card-content">
+                <span class="contact-card-label">Email</span>
+                <span class="contact-card-val" id="email-address">prathiksha@example.com</span>
+              </div>
+              <button class="copy-btn" id="copy-email-btn" title="Copy email address">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                <span class="copy-text">Copy</span>
+              </button>
+            </div>
+
+            <div class="contact-card glass-card">
+              <div class="contact-card-icon">📍</div>
+              <div class="contact-card-content">
+                <span class="contact-card-label">Location</span>
+                <span class="contact-card-val">Karnataka, India</span>
+              </div>
+            </div>
+
+            <div class="contact-card glass-card">
+              <div class="contact-card-icon">🌐</div>
+              <div class="contact-card-content">
+                <span class="contact-card-label">Socials</span>
+                <div class="contact-social-pills">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-pill">GitHub</a>
+                  <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-pill">LinkedIn</a>
+                  <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-pill">Twitter/X</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Simulation -->
+          <div class="contact-form-col glass-card reveal">
+            <h3 class="form-title">Send a Message</h3>
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-group">
+                <label for="form-name">Your Name</label>
+                <input type="text" id="form-name" class="form-input" placeholder="e.g. Alex Smith" required>
+              </div>
+
+              <div class="form-group">
+                <label for="form-email">Your Email</label>
+                <input type="email" id="form-email" class="form-input" placeholder="e.g. alex@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="form-subject">Subject</label>
+                <input type="text" id="form-subject" class="form-input" placeholder="What's this regarding?" required>
+              </div>
+
+              <div class="form-group">
+                <label for="form-message">Message</label>
+                <textarea id="form-message" class="form-input form-textarea" rows="4" placeholder="Write your message here..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="submit-form-btn">
+                <span>Send Message</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-left">
+        <span class="footer-logo">Prathiksha A</span>
+        <p class="footer-copyright">
+          &copy; <span id="current-year">2026</span> Prathiksha A. Crafted with care & code.
+        </p>
+      </div>
+      <div class="footer-right">
+        <a href="#hero" class="back-to-top" title="Back to top">
+          <span>Back to top</span>
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Container -->
+  <div id="toast" class="toast" role="alert" aria-live="polite"></div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
